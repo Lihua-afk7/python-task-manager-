@@ -47,7 +47,6 @@ while(is_active):
 
     print("")        
     print("================================")
-    print("")
 
  
 
