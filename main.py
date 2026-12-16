@@ -25,8 +25,12 @@ while(is_active):
     match command:
         case "add":
             task = input("\nEnter your task: ")
-            add_tasks(task)
-            print("Task added.")
+            
+            if(task in tasks):
+                print("Task already listed.")
+            else:    
+                add_tasks(task)
+                print("Task added.")
         case "list":
             print("-----------------")
             print("Current Tasks:\n")
