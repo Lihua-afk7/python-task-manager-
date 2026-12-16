@@ -38,12 +38,13 @@ while(is_active):
             print("-----------------")
         case "delete":
             task = input("\nEnter your task: ")
-            for task in tasks:
+            if task in tasks:
                 delete_tasks(task)
+                print("Task deleted.")
             else:
                 print("Task does not exist.")
 
-            print("Task deleted.")
+            
         case "exit":
             is_active = False
         case _:
@@ -53,5 +54,4 @@ while(is_active):
     print("================================")
 
  
-
 
